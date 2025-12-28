@@ -1,0 +1,62 @@
+# ============================
+# Backend (Java/Maven)
+# ============================
+backend/**/target/
+backend/**/*.class
+backend/**/*.jar
+backend/**/*.war
+backend/**/*.log
+backend/**/*.db
+backend/**/*.trace.db
+backend/**/*.lock.db
+
+# ============================
+# Frontend (Angular/Node)
+# ============================
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/package-lock.json
+frontend/**/*.log
+
+# ============================
+# IDE
+# ============================
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# ============================
+# OS Files
+# ============================
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ============================
+# Temporary files
+# ============================
+*.tmp
+*.temp
+*.bak
+*_backup/
+.git_backup/
+
+# ============================
+# Generated & Build artifacts
+# ============================
+*.html
+convert_to_pdf.ps1
+enrollment-build.log
+RAPPORT_EDUFLOW.md
+
+# Keep important docs
+!docs/**
+!README.md
+!**/README.md
